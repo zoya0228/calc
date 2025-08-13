@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+#main {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #fff6f9;
+    row-gap: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);    
+}
+
+h1 {
+    color: #f48fb1;
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#calc {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    padding: 20px;
+    background-color: #FFD1DC;
+    border: 2px solid #f4afc2;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+input{
+    background-color: #ffffff;
+    color: #6B5B95;
+    font-size: 20px;
+    padding: 15px;
+    width: 100%;
+    border: 2px solid #f4afc2;
+    border-radius: 20px;
+    text-align: right;
+    box-shadow: inset  2px 2px 5px rgba(0,0,0,0.05);
+}
+
+.btns {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+button {
+    font-size: px;
+    padding: 10px;
+    border: 2px solid #f4afc2;
+   
+    border-radius: 20px;
+    cursor: pointer;
+    color: #615386;
+    height: 55px;
+    width: 55px;
+    font-weight: 900;
+}
+
+button.num {
+    background-color: #f8c1d9;
+}
+
+button.num:hover {
+    background-color: #fdb6c9;
+}
+
+button.operator {
+    background-color: #b5ead7;
+}
+
+button.operator:hover {
+    background-color: #87f1ca;
+}
+
+button.equals {
+    background-color: #fcc49f;
+}
+
+button.equals:hover {
+    background-color: #f5a875;
+}

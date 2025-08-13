@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title>Calcuator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div id="main">
+        <h1>Calcuator</h1>
+
+        <div id="calc">
+
+            <input type="text" placeholder="0" readonly id="result">
+
+            <div class="btns">
+                <button class="operator" onclick="restart()">AC</button>
+                <button class="operator" onclick="eraseLastDigit()">DEL</button>
+                <button class="operator" onclick="addDigitOrOperator('/')">/</button>
+                <button class="operator" onclick="addDigitOrOperator('**')">**</button>
+            </div>
+
+            <div class="btns">
+                    <button class="num" onclick="addDigitOrOperator(7)">7</button>
+                    <button class="num" onclick="addDigitOrOperator(8)">8</button>
+                    <button class="num" onclick="addDigitOrOperator(9)">9</button>
+                    <button class="operator" onclick="addDigitOrOperator('*')">&times;</button>
+                </div>
+
+                <div class="btns">
+                    <button class="num" onclick="addDigitOrOperator(4)">4</button>
+                    <button class="num" onclick="addDigitOrOperator(5)">5</button>
+                    <button class="num" onclick="addDigitOrOperator(6)">6</button>
+                    <button class="operator" onclick="addDigitOrOperator('+')">+</button>
+                </div>
+
+                <div class="btns">
+                    <button class="num" onclick="addDigitOrOperator(1)">1</button>
+                    <button class="num" onclick="addDigitOrOperator(2)">2</button>
+                    <button class="num" onclick="addDigitOrOperator(3)">3</button>
+                    <button class="operator" onclick="addDigitOrOperator('-')">-</button>
+                </div>
+
+                <div class="btns">
+                    <button class="num" onclick="addDigitOrOperator(0)">0</button>
+                    <button class="num" onclick="addDigitOrOperator('00')">00</button>
+                    <button class="num" onclick="addDigitOrOperator('.')">.</button>
+                    <button class="equals" onclick="calculateResult()">=</button>
+                </div>
+            </div>
+        </div>
+    
+        <script src="script.js"></script>
+    </body>
+</html>
